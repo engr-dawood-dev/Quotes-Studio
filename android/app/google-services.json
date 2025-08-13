@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "823397097188",
+    "project_id": "quotes-studio-fa916",
+    "storage_bucket": "quotes-studio-fa916.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:823397097188:android:a57926150e7de2bc18d6f1",
+        "android_client_info": {
+          "package_name": "com.affirmations.quotes_studio"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcIA11bOLnO2m2KSZZqEhrR8vKm4PulBM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
